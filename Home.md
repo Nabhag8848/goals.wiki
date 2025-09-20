@@ -1,1 +1,1 @@
-Welcome to the goals wiki!
+My Journey to code after a sabbatical at 22 more context on next pages.
