@@ -8,3 +8,5 @@ while I do have a grip, I want to and feel to learn and have a strong foundation
 
 thats it, thats the plan. 
 
+
+
