@@ -1,3 +1,5 @@
+# 23rd Sept, 2025 
+
 hiii folks, its tuesday, woke up at 8:30 AM, better feeling better, just came back from excessive sunlight outside, sun bathing haha. its 11 in the morning very sunny day. yesterday, I felt fatigue again, regaining one step at a time, couldn't do much but gave one interview (didn't make it through, wasn't able explian things in confident way + they were looking for more senior), interviewer asked me what has happened to me, thanks to him to understanding my concerns.
 
 
