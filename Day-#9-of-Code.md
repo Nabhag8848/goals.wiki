@@ -1,6 +1,5 @@
-
-
 # 28th Sept, 2025
+
 
 hii folks, how its going ? its cloudy, 9:52 AM in the morning. feeling really really great. yesterday, I learnt about images and picture, audio, video, and web standards (template, slot, shadow DOM). it has been great learning so far. here's all the demos: 
 
